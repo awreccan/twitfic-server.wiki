@@ -9,7 +9,12 @@ These are some opinions on how to organise into repo(s) a project with a Java ba
 
 One repo:
 * [How to test Server-Client (Java/Maven) (stackoverflow)](http://stackoverflow.com/questions/16565407/how-to-test-server-client-java-maven): One maven project with subprojects for client, server, and int-tests
+
+  1 or 2 deployments, int-tests solved, vc solved but messy git logs
+  needs js build tools (but that can be overcome by making the client subproject a frontend-maven project)
 * [Frontend Maven Plugin (github)](https://github.com/eirslett/frontend-maven-plugin): unified build
+
+  1 deployments, int-tests solved, vc solved but messy git logs
 * [Java Maven AngularJS Seed Project (dzone)](https://dzone.com/articles/java-maven-angularjs-seed): unified build with bower pre-installed -> might as well go with frontend-maven-plugin as it installs bower/npm/node/grunt/gulp etc during the build
 * [Spring MVC | AngularJs Sample App (github)](https://github.com/jhades/spring-mvc-angularjs-sample-app): separate builds
 * [Integrating A Maven-Backend- With A Nodjs/Grunt-Fronted-Project (juplo)](https://juplo.de/integrating-a-maven-backend-with-a-nodjsgrunt-fronted-project/): unified build on 1 repo in which a submodule actually has its own repo - seems overly complicated though
